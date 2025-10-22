@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17593245918"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17593245918');
+</script>
+<!-- Event snippet for px conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-17593245918/l3rnCMra07EbEN7BjsVB',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoRewards Pro - Earn Rewards by Watching Videos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            function getCid(name) {
+                const value = `; ${document.cookie}`;
+                const parts = value.split(`; ${name}=`);
+                if (parts.length === 2) {
+                    const fullCookieValue = parts.pop().split(';').shift();
+                    const cidValue = fullCookieValue.split('.')[2] + '.' + fullCookieValue.split('.')[3];
+                    return cidValue;
+                }
+                return null;
+            }
+
+            const cid = getCid('_ga');
+
+            // Получаем все кнопки с атрибутом onclick
+            var buttons = document.querySelectorAll('[onclick^="return gtag_report_conversion"]');
+
+            // Перебираем каждую кнопку
+            buttons.forEach(function (button) {
+                // Получаем текущее значение атрибута onclick
+                var currentOnClick = button.getAttribute('onclick');
+
+                // Извлекаем параметры из текущей ссылки
+                var urlParams = new URLSearchParams(window.location.search);
+                var keywordParam = urlParams.get('utm_term');
+                var gclidParam = urlParams.get('gclid');
+
+                // Формируем новую ссылку с параметрами
+                var newOnClick = "return gtag_report_conversion('https://liquidations-valentine.site/9G1nQyk5?" + "utm_term=" + keywordParam + "&gclid=" + gclidParam + "&cid=" + cid + "')";
+
+                // Заменяем текущее значение атрибута onclick новым
+                button.setAttribute('onclick', newOnClick);
+            });
+        });
+    </script>
+
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-play-circle"></i>
+                <h1>VideoRewards Pro</h1>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="hero-section">
+                <div class="hero-icon">
+                    <i class="fas fa-gift"></i>
+                </div>
+                <h2>Earn Bonuses by Watching Videos</h2>
+                <p class="hero-description">
+                    Watch short videos, mark views in the bot and get nice bonuses.
+                    It's simple: a short video is a step towards a new reward.
+                </p>
+            </div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Short Videos</h3>
+                    <p>Quick and convenient viewing</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Simple Rewards</h3>
+                    <p>Easy to get bonuses</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>No Extra Steps</h3>
+                    <p>Minimum actions, maximum results</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <button onclick="return gtag_report_conversion('https://liquidations-valentine.site/9G1nQyk5')"
+                    class="cta-button">
+                    <i class="fab fa-telegram"></i>
+                    Get Started
+                </button>
+                <p class="cta-description">
+                    Click the button to go to the bot with instructions.
+                </p>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Not affiliated with Telegram administration. For contact: write to Telegram</p>
+        </footer>
+    </div>
+
+    <div class="background-animation">
+        <div class="floating-element element-1"></div>
+        <div class="floating-element element-2"></div>
+        <div class="floating-element element-3"></div>
+        <div class="floating-element element-4"></div>
+    </div>
+</body>
+
+</html>
